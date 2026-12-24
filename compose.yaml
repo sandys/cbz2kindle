@@ -1,0 +1,16 @@
+services:
+  cbz2kindle:
+    build: .
+    image: cbz2kindle:calibre
+    network_mode: none      # converting never needs the internet once it is built
+    volumes:
+      - ./books:/books
+      - ./library:/library  # an ordinary calibre library; open it in calibre if you like
+
+  # The same tool with internet access, for --online and --check-only
+  # (checks an ASIN or ISBN against Amazon and Open Library).
+  online:
+    image: cbz2kindle:calibre
+    volumes:
+      - ./books:/books
+      - ./library:/library

@@ -1,0 +1,22 @@
+# User data: comics and converted books stay local (hundreds of MB)
+/books/*
+!/books/PUT-COMICS-HERE.txt
+/library/
+
+# Downloaded plugin zip is committed deliberately or not at all; keep the folder note
+/plugins/*.zip.part
+
+# Working notes, probes and review reports
+/scratch/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Editors and OS
+.vscode/
+.idea/
+.DS_Store
+*:Zone.Identifier

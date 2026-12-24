@@ -1,0 +1,1 @@
+Put your comics (.cbz / .cbr) and covers (.jpg) in this folder.

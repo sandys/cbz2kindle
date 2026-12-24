@@ -1,0 +1,10 @@
+.git
+books
+library
+**/__pycache__
+.agents
+.claude
+.gemini
+scratch
+AGENTS.md
+CLAUDE.md
